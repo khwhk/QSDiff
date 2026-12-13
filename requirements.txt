@@ -1,5 +1,6 @@
 # Python 3.11. Install the PyTorch wheel for your CUDA version first.
 torch==2.6.0
+torch-geometric==2.7.0
 accelerate==1.10.0
 coloredlogs==15.0.1
 einops==0.8.1

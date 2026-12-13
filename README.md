@@ -53,6 +53,20 @@ bash scripts/USHCN.sh
 
 To select a GPU, prefix the command with `GPU_ID`, for example `GPU_ID=1 bash scripts/USHCN.sh`.
 
+### Irregular forecasting baselines
+
+Run APN, ASTGI, HyperIMTS, Hi-Patch or WarpFormer on any of the four datasets. The launcher trains and evaluates five seeds by default and reports MSE and MAE.
+
+```bash
+bash scripts/baseline.sh APN HumanActivity
+bash scripts/baseline.sh ASTGI MIMIC_III
+bash scripts/baseline.sh HyperIMTS P12
+bash scripts/baseline.sh Hi_Patch USHCN
+bash scripts/baseline.sh Warpformer USHCN
+```
+
+Each run writes per-seed `metric.json` files under `storage/reproduction/<dataset>/baseline/<model>/`.
+
 ## 🏆 Acknowledgements
 
 The data loaders and training pipeline build on [PyOmniTS](https://github.com/Ladbaby/PyOmniTS).

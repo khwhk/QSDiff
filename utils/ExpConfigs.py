@@ -380,6 +380,14 @@ class ExpConfigs:
     qsdiff_sample_val_seed: int
     qsdiff_crps_scale: str
 
+    # ASTGI
+    astgi_k_neighbors: int = 64
+    astgi_prop_layers: int = 2
+    astgi_channel_dim: int = 64
+    astgi_time_dim: int = 64
+    astgi_mlp_ratio: float = 2.0
+    astgi_channel_dist_weight: float = 1.0
+
     # Used to be compatible with ipython. Never used
     f: int = 1
 

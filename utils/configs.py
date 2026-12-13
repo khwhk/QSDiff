@@ -183,6 +183,13 @@ def get_configs(args=None) -> ExpConfigs:
     parser.add_argument('--timemixer_use_norm', type=int, default=1, help='whether to use normalize; True 1 False 0')
     # tPatchGNN
     parser.add_argument('--tpatchgnn_te_dim', type=int, default=10, help="Number of units for time encoding")
+    # ASTGI
+    parser.add_argument('--astgi_k_neighbors', type=int, default=64, help='Number of nearest neighbors.')
+    parser.add_argument('--astgi_prop_layers', type=int, default=2, help='Number of spatiotemporal propagation layers.')
+    parser.add_argument('--astgi_channel_dim', type=int, default=64, help='Channel embedding dimension.')
+    parser.add_argument('--astgi_time_dim', type=int, default=64, help='Time encoding dimension.')
+    parser.add_argument('--astgi_mlp_ratio', type=float, default=2.0, help='MLP hidden width relative to model width.')
+    parser.add_argument('--astgi_channel_dist_weight', type=float, default=1.0, help='Channel distance weight for neighbor search.')
     # CSDI
     parser.add_argument('--csdi_diffusion_steps', type=int, default=50, help='Number of CSDI diffusion steps.')
     parser.add_argument('--csdi_beta_schedule', type=str, choices=['linear', 'quad'], default='quad', help='CSDI beta schedule.')
