@@ -2,6 +2,10 @@
 
 <p align="center"><b>KDD 2027</b></p>
 
+<p align="center">
+  <a href="https://arxiv.org/abs/2612.28196"><img src="https://img.shields.io/badge/arXiv-2612.28196-b31b1b?style=flat-square" alt="QSDiff paper on arXiv"></a>
+</p>
+
 ## 📖 Overview
 
 QSDiff forecasts irregular multivariate time series directly at the requested time–variable pairs. It uses physical time gaps to correlate noise across queries and encourages the denoiser to make consistent predictions when the query set changes. A pretrained forecaster can provide a prior mean for the diffusion process.
