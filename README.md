@@ -80,13 +80,10 @@ The data loaders and training pipeline build on [PyOmniTS](https://github.com/La
 If you use QSDiff in your research, please cite our paper.
 
 ```bibtex
-@misc{wang2026querystructureddiffusionirregularmultivariate,
+@article{wang2026query,
   title={Query-Structured Diffusion for Irregular Multivariate Time Series Forecasting},
-  author={Haokai Wang and Chang Fang and Wangqiu Zhou and Jun Jia and Qi Song and Xiangyang Li},
-  year={2026},
-  eprint={2612.28196},
-  archivePrefix={arXiv},
-  primaryClass={cs.LG},
-  url={https://arxiv.org/abs/2612.28196}
+  author={Wang, Haokai and Fang, Chang and Zhou, Wangqiu and Jia, Jun and Song, Qi and Li, Xiangyang},
+  journal={arXiv preprint arXiv:2612.28196},
+  year={2026}
 }
 ```
