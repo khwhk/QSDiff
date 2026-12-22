@@ -74,3 +74,19 @@ Each run writes per-seed `metric.json` files under `storage/reproduction/<datase
 ## 🏆 Acknowledgements
 
 The data loaders and training pipeline build on [PyOmniTS](https://github.com/Ladbaby/PyOmniTS).
+
+## ✍️ Citation
+
+If you use QSDiff in your research, please cite our paper.
+
+```bibtex
+@misc{wang2026querystructureddiffusionirregularmultivariate,
+  title={Query-Structured Diffusion for Irregular Multivariate Time Series Forecasting},
+  author={Haokai Wang and Chang Fang and Wangqiu Zhou and Jun Jia and Qi Song and Xiangyang Li},
+  year={2026},
+  eprint={2612.28196},
+  archivePrefix={arXiv},
+  primaryClass={cs.LG},
+  url={https://arxiv.org/abs/2612.28196}
+}
+```
